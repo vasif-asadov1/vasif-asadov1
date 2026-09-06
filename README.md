@@ -39,78 +39,7 @@ Beyond data, I use AI as a force multiplier for software development — I lead 
 
 **Desktop Development** ![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white) ![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white) ![PyInstaller](https://img.shields.io/badge/PyInstaller-3776AB?style=flat-square&logo=python&logoColor=white)
 
----
 
-## Featured Projects
-
-### 🏗️ E-commerce Cloud Analytics Pipeline
-> *AWS S3 · Snowflake · dbt · Databricks · MLflow · Power BI*
-
-End-to-end cloud data pipeline built on the **Olist e-commerce dataset**, structured around a full **medallion architecture** (Bronze → Silver → Gold). Raw data is ingested from Kaggle into an S3 data lake, cleaned and transformed via dbt into a Snowflake warehouse, then surfaced to a Power BI executive dashboard. The ML layer (Databricks + MLflow) solves a multi-class classification problem — predicting customer review scores — with SHAP analysis for feature interpretability and A/B testing for statistical validation.
-
-`AWS S3` `IAM` `Snowflake` `dbt` `Databricks` `MLflow` `Power BI` `SHAP` `Spark ML`
-
-<br>
-
-### 🏦 Home Credit Default Risk Analysis & Prediction
-> *Python · DuckDB · XGBoost · LightGBM · SHAP*
-
-Credit risk modeling on a **307,511-customer dataset** spanning 7+ relational tables (20M+ rows). The project involves deep multi-table EDA with 50+ structured business questions, extensive feature engineering (146 final features engineered from 250+ raw columns), and WoE encoding to handle high-cardinality categoricals. Final models: **LightGBM achieved 0.79 ROC-AUC and 0.696 Recall**. DuckDB was used throughout for fast out-of-core SQL processing.
-
-`DuckDB` `XGBoost` `LightGBM` `Scikit-learn` `SHAP` `WoE Encoding` `Stratified K-Fold CV`
-
-<br>
-
-### 📉 Customer Churn Prediction — Telecom
-> *Python · Scikit-learn · XGBoost · LightGBM · Streamlit*
-
-End-to-end ML pipeline predicting telecom customer churn. Includes Chi-Square and ANOVA-based feature selection, 9-model comparison baseline, hyperparameter tuning via RandomizedSearchCV, and imbalance handling (SMOTE + undersampling). Deployed as an interactive **Streamlit web app** using sklearn Pipelines and ColumnTransformer. SHAP analysis on both Logistic Regression and XGBoost reveals that **tenure, contract type, and monthly charges** are the dominant churn drivers.
-
-`Scikit-learn` `XGBoost` `LightGBM` `SHAP` `SMOTE` `Streamlit` `Pipelines`
-
-<br>
-
-### 📊 B2C Sales Analysis — AdventureWorks DW
-> *SQL Server · T-SQL · Tableau · Docker*
-
-Full analytical workflow on the AdventureWorksDW2022 dataset, scoped exclusively to B2C sales. Stood up SQL Server in a Docker container on Linux, restructured the schema into an 11-table star schema, and answered 23 business questions spanning executive KPIs, customer segmentation, product profitability, geographic distribution, and SLA adherence. Published an executive **Tableau dashboard** with a dynamic KPI parameter allowing stakeholders to toggle between Revenue, Cost, Profit, and Order Count across all visuals.
-
-`SQL Server` `T-SQL` `Docker` `Tableau` `Star Schema` `Data Modeling`
-
-<br>
-
-### 📦 pysqdb — PyPI Package
-> *Python · DuckDB · GitHub Actions*
-
-Open-source Python library published on **PyPI** (`pip install pysqdb`) that wraps DuckDB with a Pandas-like declarative API. Provides zero-copy views, SQL-native imputation, outlier handling, multi-table joins via Python dicts, window functions, and aggregation pipelines — all designed for large datasets that exceed RAM. CI/CD via **GitHub Actions** automates testing and publishing on every release.
-
-[![PyPI](https://img.shields.io/pypi/v/pysqdb?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/pysqdb/) [![GitHub](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/vasif-asadov1/pysqdb)
-
-`DuckDB` `Python` `PyPI` `GitHub Actions` `CI/CD`
-
-<br>
-
-### 🗣️ Language Learner — Desktop App *(AI-Augmented)*
-> *Python · PyQt6 · SQLite · PyInstaller*
-
-Cross-platform desktop translation and vocabulary app with **zero ads, zero subscriptions, and no usage limits**. Features include real-time translation across 11 target languages, automated PDF note generation (1-column and 2-column layouts), SQLite session storage, smart German article detection (der/die/das), contextual synonyms, and phonetic transliteration for Russian, Arabic, and Persian scripts. Ships as a standalone binary for both Windows and Linux via PyInstaller.
-
-[![Releases](https://img.shields.io/github/v/release/vasif-asadov1/language-learner?style=flat-square&logo=github)](https://github.com/vasif-asadov1/language-learner/releases)
-
-`PyQt6` `SQLite` `ReportLab` `PyInstaller` `Cross-platform`
-
-<br>
-
-### 🌙 AyahFinder Royal Edition — Desktop App *(AI-Augmented)*
-> *Python · PySide6 · QTextDocument · GitHub Actions*
-
-Offline Quran verse search and PDF export application with a premium royal-themed UI (deep navy/magenta/rose-gold palette). Supports **8 translation languages**, smart search by name or ID, auto-scroll TOC sidebar, dynamic Arabic typography (3 script choices), and high-fidelity PDF export with linear gradient backgrounds. Cross-platform builds (Windows `.exe` + Linux binary) automated via GitHub Actions CI/CD.
-
-[![Releases](https://img.shields.io/github/v/release/vasif-asadov1/AyahFinder?style=flat-square&logo=github)](https://github.com/vasif-asadov1/AyahFinder/releases)
-
-`PySide6` `QTextDocument` `QPrinter` `PyInstaller` `GitHub Actions`
-
----
 
 ## 🎓 Education
 
