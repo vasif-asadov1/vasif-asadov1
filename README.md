@@ -2,7 +2,7 @@
 
 **Data Engineering | Data Analytics | Data Science**
 
-[LinkedIn](https://www.linkedin.com/in/vasif-asadov1/) · [Personal Website](https://vasif-asadov1.github.io/) · [YouTube](https://www.youtube.com/@data_insights_vasif)
+[LinkedIn](https://www.linkedin.com/in/vasif-asadov1/) 
 
 ## About
 
@@ -90,6 +90,5 @@ Thesis: *AI-Based Model Predictive Control of Nonlinear Systems*
 - **Azerbaijan Presidential Scholarship** — Ranked first nationally with a university entrance examination score of 700/700.
 - **Turkish Government Scholarship** — Fully funded graduate studies at Yıldız Technical University.
 
-## Contact
 
-For professional opportunities, project discussions, or collaboration, connect with me on [LinkedIn](https://www.linkedin.com/in/vasif-asadov1/). Additional project documentation and technical articles are available on my [personal website](https://vasif-asadov1.github.io/).
+
